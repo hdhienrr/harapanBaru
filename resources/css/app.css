@@ -1,0 +1,113 @@
+/* Variable Global */
+:root {
+    --hope-blue: #1a73e8;
+    --renew-green: #34a853;
+    --warm-orange: #f9ab00;
+    --soft-gray: #f8f9fa;
+}
+
+/* Base Styles */
+body {
+    font-family: 'Open Sans', sans-serif;
+    padding-top: 80px;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+/* Components: Navbar */
+.hope-navbar {
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Components: Buttons */
+.hope-btn-primary {
+    background-color: var(--hope-blue);
+    border-color: var(--hope-blue);
+    color: white;
+}
+
+.hope-btn-primary:hover {
+    background-color: #0d5bba;
+    border-color: #0d5bba;
+    color: white;
+}
+
+/* Components: Badges */
+.hope-badge {
+    background-color: var(--warm-orange);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* Layout: Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 40px 0;
+    margin-top: auto;
+}
+
+/* Page: Home - Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--hope-blue), #0d5bba);
+    color: white;
+    padding: 80px 0;
+    margin-bottom: 40px;
+}
+
+/* Page: Home - Feature Cards */
+.feature-card {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    height: 100%;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Page: Home - Stats */
+.stats-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--hope-blue);
+}
+
+/* Page: Home - Articles */
+.article-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.article-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Page: Home - Downloads */
+.download-card {
+    border-left: 4px solid var(--renew-green);
+}
+
+/* Page: Login */
+.login-container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    background: white;
+}
